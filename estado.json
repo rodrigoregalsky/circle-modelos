@@ -1,5 +1,5 @@
 {
-  "revisado_en": "2026-12-14T01:04:51Z",
+  "revisado_en": "2026-12-15T06:48:00Z",
   "version": 3,
   "release": "modelos-v3",
   "modelos": [
@@ -7,13 +7,13 @@
       "id": "parakeet-v3",
       "nombre": "Parakeet v3 (voz a texto)",
       "estado": "CANDIDATO_PROBADO",
-      "detalle": "revision nueva ed5d745623 en Hugging Face; ya se probo: empeoraba, se mantiene la vigente",
+      "detalle": "revision nueva 47ae16ffe8 en Hugging Face; la prueba dio peor: se mantiene la vigente",
       "prueba": [
         {
           "metrica": "asr_wer",
           "vigente": 0.073597,
-          "candidato": 0.074517,
-          "empeora": true
+          "candidato": 0.072677,
+          "empeora": false
         },
         {
           "metrica": "es_wer",
@@ -24,8 +24,8 @@
         {
           "metrica": "cadena_wer",
           "vigente": 0.149254,
-          "candidato": 0.141791,
-          "empeora": false
+          "candidato": 0.171642,
+          "empeora": true
         },
         {
           "metrica": "vad_f1",
@@ -74,6 +74,24 @@
   ],
   "vigente_descargable": true,
   "copia_propia": "los 9 archivos coinciden con la ficha",
+  "prueba_vigente": {
+    "asr_wer": 0.07359705611775529,
+    "asr_errores": 80,
+    "asr_palabras": 1087,
+    "es_wer": 0.07727690892364306,
+    "es_errores": 84,
+    "es_palabras": 1087,
+    "vad_f1": 0.9870291584518003,
+    "vad_segmentos": 6,
+    "cadena_wer": 0.14925373134328357,
+    "voces_acierto": 1.0,
+    "voces_personas": 2,
+    "voces_error_personas": 0,
+    "voces_misma": 0.8521872487845551,
+    "voces_distinta": 0.27959082371328103,
+    "voces_separacion": 0.5725964250712741,
+    "segundos": 160.4
+  },
   "resumen": "Parakeet v3 (voz a texto): CANDIDATO_PROBADO",
   "eventos": [
     {
@@ -88,6 +106,23 @@
         "nombre": "error de palabras",
         "vigente": 0.073597,
         "candidato": 0.074517,
+        "porcentaje": true,
+        "pasa": false
+      },
+      "version": 3
+    },
+    {
+      "id": "MODELO_NUEVO:parakeet-v3:8dced7f9303204c2",
+      "tipo": "MODELO_NUEVO",
+      "fecha": "2026-12-15T06:54:19Z",
+      "modelo": "parakeet-v3",
+      "nombre": "Parakeet v3 (voz a texto)",
+      "detalle": "revision nueva 47ae16ffe8 en Hugging Face; la prueba dio peor: se mantiene la vigente",
+      "prueba": {
+        "metrica": "asr_wer",
+        "nombre": "error de palabras",
+        "vigente": 0.073597,
+        "candidato": 0.072677,
         "porcentaje": true,
         "pasa": false
       },
@@ -143,6 +178,55 @@
         }
       ],
       "probado_en": "2026-11-20T16:55:40Z"
+    },
+    "8dced7f9303204c2ffb4b7f7fd95ac98d343a8ee7dcab307cbfd7ae56bcf1e69": {
+      "modelo": "parakeet-v3",
+      "pasa": false,
+      "prueba": [
+        {
+          "metrica": "asr_wer",
+          "vigente": 0.073597,
+          "candidato": 0.072677,
+          "empeora": false
+        },
+        {
+          "metrica": "es_wer",
+          "vigente": 0.077277,
+          "candidato": 0.077277,
+          "empeora": false
+        },
+        {
+          "metrica": "cadena_wer",
+          "vigente": 0.149254,
+          "candidato": 0.171642,
+          "empeora": true
+        },
+        {
+          "metrica": "vad_f1",
+          "vigente": 0.987029,
+          "candidato": 0.987029,
+          "empeora": false
+        },
+        {
+          "metrica": "voces_acierto",
+          "vigente": 1.0,
+          "candidato": 1.0,
+          "empeora": false
+        },
+        {
+          "metrica": "voces_error_personas",
+          "vigente": 0,
+          "candidato": 0,
+          "empeora": false
+        },
+        {
+          "metrica": "voces_separacion",
+          "vigente": 0.572596,
+          "candidato": 0.572596,
+          "empeora": false
+        }
+      ],
+      "probado_en": "2026-12-15T06:54:19Z"
     }
   },
   "pendientes": {}
